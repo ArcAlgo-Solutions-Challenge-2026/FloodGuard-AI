@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.log
+dist/
+build/
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.pdf
+extract_pdf.py
+readme_content.txt

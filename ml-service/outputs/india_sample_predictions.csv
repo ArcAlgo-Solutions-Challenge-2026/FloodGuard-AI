@@ -1,0 +1,11 @@
+location,state,actual_probability,predicted_probability,error
+Gaya,Bihar,0.645,0.524,0.121
+Bhopal,Madhya Pradesh,0.671,0.594,0.077
+Srinagar,Jammu and Kashmir,0.725,0.625,0.1
+Barasat,West Bengal,0.647,0.682,0.035
+Bilaspur,Chhattisgarh,0.364,0.554,0.19
+Dhule,Maharashtra,0.523,0.561,0.038
+Cuttack,Odisha,0.472,0.521,0.049
+Etawah,Uttar Pradesh,0.461,0.558,0.097
+Begusarai,Bihar,0.585,0.605,0.02
+Kota,Rajasthan,0.515,0.591,0.076
